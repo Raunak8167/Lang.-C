@@ -1,28 +1,32 @@
-# C Programming Journey
+# C Programming Practice
 
-A practical collection of C programs, exercises, pattern problems, and experiments created while learning the C programming language.
-
-This repository documents both the concepts being studied and progress made through hands-on problem solving.
+A personal collection of C programs and exercises created while learning the C programming language. The repository is organized by topic and includes fundamentals, problem-solving practice, arrays, functions, matrices, strings, and pointers.
 
 ## Repository structure
 
-| Folder | Contents |
+| Folder | Topics |
 |---|---|
-| `01-Basics` | Introductory programs and input/output |
-| `02-Pattern-Printing` | Pattern-printing exercises |
-| `03-Arrays` | Array and character-array practice |
-| `04-Practice-Sets` | Programs grouped by original practice day |
+| `01-Basics/` | Basic syntax, input/output, and introductory programs |
+| `02-Pattern-Printing/` | Star, number, hollow, and other loop-based patterns |
+| `03-Arrays/` | Array traversal, searching, reversing, merging, rearrangement, and problem-solving |
+| `04-Practice-Sets/` | Day-wise practice exercises, kept in their original sequence |
+| `05-Functions/` | User-defined functions, recursion, number problems, and function-based exercises |
+| `06-Two-Dimensional-Arrays/` | Matrix input/output, arithmetic, transpose, rotation, and matrix algorithms |
+| `07-Strings/` | String basics, copying, insertion, deletion, frequency, and character-occurrence problems |
+| `08-Advanced-Loops/` | Applied exercises using loops, conditions, and menu-driven logic |
+| `09-Number-Problems/` | Number-based programs such as perfect-number checking |
+| `10-Pointers/` | Pointer fundamentals and array traversal practice |
 
-The original practice-day grouping is retained inside `04-Practice-Sets` so the history of the exercises remains understandable. Some filenames such as `Problem1.c` are intentionally retained from the original practice sets.
+The repository currently contains **124 C source files**.
 
-## How to compile and run
+## Compile and run
 
-You need a C compiler such as GCC.
+Use GCC or another C compiler. Most files are independent programs with their own `main()` function, so compile one source file at a time.
 
-Compile a source file:
+Compile with GCC:
 
 ```bash
-gcc path/to/program.c -o program
+gcc -std=c11 path/to/program.c -o program
 ```
 
 Run on Linux/macOS:
@@ -34,34 +38,42 @@ Run on Linux/macOS:
 Run on Windows PowerShell:
 
 ```powershell
-gcc path/to/program.c -o program.exe
+gcc -std=c11 path/to/program.c -o program.exe
 ./program.exe
 ```
 
-For example:
+For programs using functions from `math.h`, add `-lm` if your GCC environment requires explicit math-library linking:
 
 ```bash
-gcc 01-Basics/Input-Output/sum.c -o sum
+gcc -std=c11 path/to/program.c -o program -lm
 ```
 
-## Topics represented
+## Current learning areas
 
-- Basic input and output
-- Operators and expressions
-- Conditional logic
-- Loops and pattern printing
-- Arrays and character arrays
-- Small problem-solving exercises
+- C fundamentals, operators, conditions, and loops
+- Pattern printing and nested-loop logic
+- One-dimensional arrays and array problem-solving
+- Functions and recursion
+- Two-dimensional arrays and matrix operations
+- Strings and character processing
+- Pointers and array traversal
+- Applied programming exercises
 
-The collection will expand as more topics are covered, including functions, recursion, multidimensional arrays, and pointers.
+## Review notes
 
-## Repository principles
+This repository is a learning archive, not a production-ready C library. A few exercises are incomplete or need further validation. In particular:
 
-- Keep C source code as the primary artifact.
-- Compile programs locally; generated executables are not committed.
-- Prefer descriptive filenames when the purpose of a program is clear.
-- Keep practice solutions simple and preserve the learning process.
+- Files marked with `todo` or `incomplete` are unfinished placeholders.
+- `rearrange_even_before_odd.c` currently declares its variable-length array before reading the array size; that declaration needs correction before running the program.
+- `attendance_grading_exercise.c` should be reviewed because the exercise's attendance input is also used for the grade thresholds.
+- Some string and array exercises need boundary checks for full-size input buffers.
 
-## About
+These observations are documentation notes only; the original program logic has not been rewritten as part of this organization update.
 
-This is a personal learning repository maintained alongside undergraduate computer science studies. It is intended as a transparent record of practice, experimentation, and improvement.
+## Repository conventions
+
+- Keep C source files as the primary content.
+- Compile programs locally; generated executables and build output should not be committed.
+- Add new exercises to the closest topic folder.
+- Prefer descriptive, lowercase filenames with underscores.
+- Preserve the day-wise organization under `04-Practice-Sets/`.
